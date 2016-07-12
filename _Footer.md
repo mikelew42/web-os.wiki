@@ -1,1 +1,1 @@
-Custom footer?
+its the same on each page..
