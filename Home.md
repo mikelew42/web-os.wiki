@@ -6,7 +6,7 @@ Image
 **Description**
 Image
 Text
-- lists
+- [New Page 1](https://github.com/mikelew42/webolution/wiki/New-Page-1)
 - lists
 - lists of links to other wiki pages
 Text
